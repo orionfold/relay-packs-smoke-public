@@ -1,0 +1,8 @@
+id: github-publish-release-smoke
+version: 0.1.0
+name: GitHub Publish Release Smoke
+description: Synthetic composed app used only for the Relay 0.37 GitHub publishing QA matrix.
+profiles: []
+blueprints: []
+tables: []
+schedules: []

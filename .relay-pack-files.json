@@ -1,0 +1,9 @@
+{
+  "schema": "orionfold.relay-pack-publish/v1",
+  "artifactHash": "668a0598ac98453deecb81bd733c1367b4e481cef2845abbbfee328352ee540d",
+  "entryPoint": "pack.yaml",
+  "files": [
+    "base/manifest.yaml",
+    "pack.yaml"
+  ]
+}
